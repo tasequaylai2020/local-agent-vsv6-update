@@ -1,6 +1,6 @@
 {
-  "version": "11.0",
-  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v11.0/local-agent-vsv6-v11.zip",
-  "sha256": "20563d6a4dd9500025f2a16f1421a19f385fb2f7552970fb827993578700af1a",
-  "notes": "Bản 11 (giai đoạn 5): install_autostart.ps1 tạo lịch tự khởi động gateway + bot khi đăng nhập Windows, chạy nền, tự khởi động lại khi sập, log trong agent/logs."
+  "version": "11.1",
+  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v11.1/local-agent-vsv6-v11.1.zip",
+  "sha256": "55253d814347cc6b46d32655fc0015d243da781a4abbf24bb67c95099c67f006",
+  "notes": "Bản 11.1: sửa install_autostart.ps1 lỗi UserId (dùng dạng DOMAIN\\user), script dừng ngay khi lỗi thay vì báo thành công giả."
 }

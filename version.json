@@ -1,6 +1,6 @@
 {
-  "version": "9.0",
-  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v9.0/local-agent-vsv6-v9.zip",
-  "sha256": "ed1f8d5a3eef66d3e5788496b1c192a9146dad2f894f8af49fc9d5d70f491504",
-  "notes": "Bản 9 (giai đoạn 3): Muse ghi file trong workspace (có sao lưu bản cũ) và chạy file Python thật, nhận mã thoát/stdout/stderr/traceback để tự sửa tới khi chạy đúng. Trần 12 lượt một việc."
+  "version": "9.1",
+  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v9.1/local-agent-vsv6-v9.1.zip",
+  "sha256": "ada6d6c346950ce6802ac5a3b6e9fb854c57714f23f47c8aebd57727bf6d521e",
+  "notes": "Bản 9.1: sửa lỗi kẹt Connecting lặp lại - script cài gateway bật 1 warm thread (WARM_THREADS=1, concurrency=2) và /muse thử lại hai lần khi workspace kẹt kết nối."
 }

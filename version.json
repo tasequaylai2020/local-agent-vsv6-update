@@ -1,6 +1,6 @@
 {
-  "version": "8.0",
-  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v8.0/local-agent-vsv6-v8.zip",
-  "sha256": "811998119db27fb02a8d20467415afa198fe225f4321af9e2ee429298ab8746d",
-  "notes": "Bản 8: Muse đọc file trong workspace (giai đoạn 2) và tự cập nhật qua Telegram bằng lệnh /update."
+  "version": "8.1",
+  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v8.1/local-agent-vsv6-v8.1.zip",
+  "sha256": "1097fbe92f77098a510713ddacfda8c17214b798f30e62e19d449df26ecb9d5f",
+  "notes": "Bản 8.1: /muse tự thử lại một lần khi muse.ai kẹt kết nối workspace (upstream workspace is stuck connecting), lỗi còn lại hướng dẫn khởi động lại gateway."
 }

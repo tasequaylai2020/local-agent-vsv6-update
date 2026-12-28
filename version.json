@@ -1,6 +1,6 @@
 {
-  "version": "12.1",
-  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v12.1/local-agent-vsv6-v12.1.zip",
-  "sha256": "939f9e31a8d22db59781b47bedaf405ae361dab82c303e607b186f222c306ec3",
-  "notes": "Bản 12.1: /muse tự thử lại khi gateway báo 'no first token from assistant' (workspace nguội), như lỗi kẹt kết nối."
+  "version": "13.0",
+  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v13.0/local-agent-vsv6-v13.zip",
+  "sha256": "a02d9498fbc43498974604b92d6f1f969bd6b590ebcbc3e52b5620ec5516c028",
+  "notes": "Bản 13.0: tin nhắn thường mặc định hỏi Muse; /local hoặc /research mới chạy Glimmer kèm tra cứu nguồn."
 }

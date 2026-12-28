@@ -1,6 +1,6 @@
 {
-  "version": "8.1",
-  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v8.1/local-agent-vsv6-v8.1.zip",
-  "sha256": "1097fbe92f77098a510713ddacfda8c17214b798f30e62e19d449df26ecb9d5f",
-  "notes": "Bản 8.1: /muse tự thử lại một lần khi muse.ai kẹt kết nối workspace (upstream workspace is stuck connecting), lỗi còn lại hướng dẫn khởi động lại gateway."
+  "version": "9.0",
+  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v9.0/local-agent-vsv6-v9.zip",
+  "sha256": "ed1f8d5a3eef66d3e5788496b1c192a9146dad2f894f8af49fc9d5d70f491504",
+  "notes": "Bản 9 (giai đoạn 3): Muse ghi file trong workspace (có sao lưu bản cũ) và chạy file Python thật, nhận mã thoát/stdout/stderr/traceback để tự sửa tới khi chạy đúng. Trần 12 lượt một việc."
 }

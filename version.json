@@ -1,6 +1,6 @@
 {
-  "version": "12.0",
-  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v12.0/local-agent-vsv6-v12.zip",
-  "sha256": "e426975a56ef99503ba4509255cd065140abd2db44e6ff9ef10482aa2cfd906e",
-  "notes": "Bản 12.0: /muse có thêm hành động delete_file, chỉ xóa trong workspace, file chuyển vào .muse-trash để khôi phục được."
+  "version": "12.1",
+  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v12.1/local-agent-vsv6-v12.1.zip",
+  "sha256": "939f9e31a8d22db59781b47bedaf405ae361dab82c303e607b186f222c306ec3",
+  "notes": "Bản 12.1: /muse tự thử lại khi gateway báo 'no first token from assistant' (workspace nguội), như lỗi kẹt kết nối."
 }

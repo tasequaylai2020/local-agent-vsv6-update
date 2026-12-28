@@ -1,6 +1,6 @@
 {
-  "version": "13.0",
-  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v13.0/local-agent-vsv6-v13.zip",
-  "sha256": "a02d9498fbc43498974604b92d6f1f969bd6b590ebcbc3e52b5620ec5516c028",
-  "notes": "Bản 13.0: tin nhắn thường mặc định hỏi Muse; /local hoặc /research mới chạy Glimmer kèm tra cứu nguồn."
+  "version": "13.1",
+  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v13.1/local-agent-vsv6-v13.1.zip",
+  "sha256": "1b9c532c53a163183e776651a0653c85bc86c2779189f8ca6d93cf5df1f138ca",
+  "notes": "Bản 13.1: bot chỉ chạy một tiến trình duy nhất (bản trùng tự tắt), /status hiện số bản đang chạy."
 }

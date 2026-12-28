@@ -1,6 +1,6 @@
 {
-  "version": "13.1",
-  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v13.1/local-agent-vsv6-v13.1.zip",
-  "sha256": "1b9c532c53a163183e776651a0653c85bc86c2779189f8ca6d93cf5df1f138ca",
-  "notes": "Bản 13.1: bot chỉ chạy một tiến trình duy nhất (bản trùng tự tắt), /status hiện số bản đang chạy."
+  "version": "14.0",
+  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v14.0/local-agent-vsv6-v14.zip",
+  "sha256": "59316e3953356d2b67212dd6ca29dba2d28f9497abe7bf38e1bc760923880a33",
+  "notes": "Bản 14.0: bot tự ping giữ workspace Muse thức mỗi 10 phút khi rảnh; việc Muse kẹt sau thời gian nghỉ thì tự khởi động lại gateway và thử lại một lần."
 }

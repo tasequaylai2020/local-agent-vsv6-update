@@ -1,6 +1,6 @@
 {
-  "version": "9.1",
-  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v9.1/local-agent-vsv6-v9.1.zip",
-  "sha256": "ada6d6c346950ce6802ac5a3b6e9fb854c57714f23f47c8aebd57727bf6d521e",
-  "notes": "Bản 9.1: sửa lỗi kẹt Connecting lặp lại - script cài gateway bật 1 warm thread (WARM_THREADS=1, concurrency=2) và /muse thử lại hai lần khi workspace kẹt kết nối."
+  "version": "9.2",
+  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v9.2/local-agent-vsv6-v9.2.zip",
+  "sha256": "2cd8424981d9aa3941181998c9a0f67d1918170572d66c9bd19ed3746d0f6181",
+  "notes": "Bản 9.2: ghi file qua content_b64 để nội dung code không bị giao diện muse.ai làm hỏng xuống dòng/thụt lề/__name__; bộ đọc hành động JSON chấp nhận xuống dòng thật trong chuỗi."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "11.1",
-  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v11.1/local-agent-vsv6-v11.1.zip",
-  "sha256": "55253d814347cc6b46d32655fc0015d243da781a4abbf24bb67c95099c67f006",
-  "notes": "Bản 11.1: sửa install_autostart.ps1 lỗi UserId (dùng dạng DOMAIN\\user), script dừng ngay khi lỗi thay vì báo thành công giả."
+  "version": "11.2",
+  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v11.2/local-agent-vsv6-v11.2.zip",
+  "sha256": "642e828806ee1f3816ea92644759f4a0191f7a515896d62fbef1201ad7c94017",
+  "notes": "Bản 11.2: sửa bot chết khi chạy nền bằng pythonw (sys.stdout là None làm print() văng lỗi ở dòng log đầu tiên)."
 }

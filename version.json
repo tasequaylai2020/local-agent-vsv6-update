@@ -1,6 +1,6 @@
 {
-  "version": "10.0",
-  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v10.0/local-agent-vsv6-v10.zip",
-  "sha256": "cf9ec438308c154b49ba0575f8c57b923cacecffe8645b516d1b9dbd57b5a900",
-  "notes": "Bản 10 (giai đoạn 4): vùng dữ liệu chỉ đọc ngoài workspace qua muse_read_dirs trong config.json, lệnh /files liệt kê vùng đang mở. File nhạy cảm vẫn chặn cứng, vùng dữ liệu không ghi/chạy được."
+  "version": "11.0",
+  "url": "https://github.com/tasequaylai2020/local-agent-vsv6-update/releases/download/v11.0/local-agent-vsv6-v11.zip",
+  "sha256": "20563d6a4dd9500025f2a16f1421a19f385fb2f7552970fb827993578700af1a",
+  "notes": "Bản 11 (giai đoạn 5): install_autostart.ps1 tạo lịch tự khởi động gateway + bot khi đăng nhập Windows, chạy nền, tự khởi động lại khi sập, log trong agent/logs."
 }
